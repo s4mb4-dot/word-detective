@@ -1,0 +1,428 @@
+{
+  "everyday": [
+    {
+      "word": "candid",
+      "clue1": "Truthful and straightforward; frank.",
+      "clue2": "honest, outspoken, blunt",
+      "clue3": "Her _____ response to the question surprised everyone in the room.",
+      "clue4": "Starts with c, has 6 letters"
+    },
+    {
+      "word": "gentle",
+      "clue1": "Mild in temperament or behavior; not harsh or severe.",
+      "clue2": "soft, tender, mild",
+      "clue3": "The nurse had a _____ touch that put the patients at ease.",
+      "clue4": "Starts with g, has 6 letters"
+    },
+    {
+      "word": "brave",
+      "clue1": "Ready to face and endure danger or pain; showing courage.",
+      "clue2": "courageous, fearless, valiant",
+      "clue3": "The _____ firefighter rushed into the burning building without hesitation.",
+      "clue4": "Starts with b, has 5 letters"
+    },
+    {
+      "word": "clever",
+      "clue1": "Quick to understand, learn, and devise ideas; mentally sharp.",
+      "clue2": "smart, ingenious, shrewd",
+      "clue3": "She came up with a _____ solution that no one else had considered.",
+      "clue4": "Starts with c, has 6 letters"
+    },
+    {
+      "word": "humble",
+      "clue1": "Having a modest view of one's own importance; not arrogant.",
+      "clue2": "modest, unassuming, meek",
+      "clue3": "Despite his enormous success, the scientist remained _____ about his achievements.",
+      "clue4": "Starts with h, has 6 letters"
+    },
+    {
+      "word": "fierce",
+      "clue1": "Showing a heartfelt and powerful intensity; ferocious in nature.",
+      "clue2": "ferocious, savage, intense",
+      "clue3": "The _____ storm tore through the town, uprooting trees and damaging homes.",
+      "clue4": "Starts with f, has 6 letters"
+    },
+    {
+      "word": "eager",
+      "clue1": "Strongly wanting to do or have something; keenly enthusiastic.",
+      "clue2": "enthusiastic, keen, anxious",
+      "clue3": "The students were _____ to begin the science experiment they had planned.",
+      "clue4": "Starts with e, has 5 letters"
+    },
+    {
+      "word": "calm",
+      "clue1": "Not showing or feeling nervousness, anger, or other strong emotions.",
+      "clue2": "serene, tranquil, composed",
+      "clue3": "She remained perfectly _____ even when the fire alarm went off unexpectedly.",
+      "clue4": "Starts with c, has 4 letters"
+    },
+    {
+      "word": "swift",
+      "clue1": "Happening quickly or promptly; moving with great speed.",
+      "clue2": "fast, rapid, speedy",
+      "clue3": "The _____ current carried the small boat downstream in seconds.",
+      "clue4": "Starts with s, has 5 letters"
+    },
+    {
+      "word": "bold",
+      "clue1": "Showing a willingness to take risks; confident and courageous.",
+      "clue2": "daring, audacious, fearless",
+      "clue3": "The architect presented a _____ design that challenged conventional building styles.",
+      "clue4": "Starts with b, has 4 letters"
+    },
+    {
+      "word": "blunt",
+      "clue1": "Uncompromisingly forthright in speech; direct to the point of rudeness.",
+      "clue2": "direct, frank, brusque",
+      "clue3": "His _____ criticism of the proposal offended several members of the committee.",
+      "clue4": "Starts with b, has 5 letters"
+    },
+    {
+      "word": "vivid",
+      "clue1": "Producing powerful feelings or strong, clear images in the mind.",
+      "clue2": "bright, striking, intense",
+      "clue3": "The sunset painted the sky in _____ shades of orange, pink, and purple.",
+      "clue4": "Starts with v, has 5 letters"
+    },
+    {
+      "word": "stern",
+      "clue1": "Serious and unrelenting, especially in asserting authority or discipline.",
+      "clue2": "strict, severe, harsh",
+      "clue3": "The judge gave a _____ warning to the defendant about future violations.",
+      "clue4": "Starts with s, has 5 letters"
+    },
+    {
+      "word": "witty",
+      "clue1": "Showing or characterized by quick and inventive verbal humor.",
+      "clue2": "humorous, clever, amusing",
+      "clue3": "Her _____ remarks during dinner had the entire table laughing uncontrollably.",
+      "clue4": "Starts with w, has 5 letters"
+    },
+    {
+      "word": "loyal",
+      "clue1": "Giving or showing firm and constant support or allegiance to a person or institution.",
+      "clue2": "faithful, devoted, steadfast",
+      "clue3": "The _____ dog waited at the train station every day for its owner to return.",
+      "clue4": "Starts with l, has 5 letters"
+    },
+    {
+      "word": "scarce",
+      "clue1": "Insufficient for the demand; available only in small quantities.",
+      "clue2": "rare, limited, sparse",
+      "clue3": "Clean drinking water became _____ in the region after months of drought.",
+      "clue4": "Starts with s, has 6 letters"
+    },
+    {
+      "word": "fragile",
+      "clue1": "Easily broken or damaged; requiring careful handling.",
+      "clue2": "delicate, brittle, flimsy",
+      "clue3": "The antique vase was extremely _____ and had to be wrapped in layers of padding.",
+      "clue4": "Starts with f, has 7 letters"
+    },
+    {
+      "word": "subtle",
+      "clue1": "So delicate or precise as to be difficult to analyze or describe.",
+      "clue2": "nuanced, understated, faint",
+      "clue3": "There was a _____ difference between the two shades of blue that most people missed.",
+      "clue4": "Starts with s, has 6 letters"
+    },
+    {
+      "word": "absurd",
+      "clue1": "Wildly unreasonable, illogical, or inappropriate; laughably foolish.",
+      "clue2": "ridiculous, preposterous, ludicrous",
+      "clue3": "The idea of building a house entirely out of chocolate sounded completely _____.",
+      "clue4": "Starts with a, has 6 letters"
+    },
+    {
+      "word": "genuine",
+      "clue1": "Truly what something is said to be; authentic and not counterfeit.",
+      "clue2": "authentic, real, sincere",
+      "clue3": "The expert confirmed that the painting was a _____ masterpiece from the 17th century.",
+      "clue4": "Starts with g, has 7 letters"
+    }
+  ],
+  "academic": [
+    {
+      "word": "pragmatic",
+      "clue1": "Dealing with things sensibly and realistically; focused on practical results.",
+      "clue2": "practical, realistic, sensible",
+      "clue3": "The manager took a _____ approach, choosing the solution that was most cost-effective.",
+      "clue4": "Starts with p, has 9 letters"
+    },
+    {
+      "word": "empirical",
+      "clue1": "Based on observation or experience rather than theory or pure logic.",
+      "clue2": "observational, experiential, experimental",
+      "clue3": "The researchers gathered _____ data by conducting hundreds of field experiments.",
+      "clue4": "Starts with e, has 9 letters"
+    },
+    {
+      "word": "ambiguous",
+      "clue1": "Open to more than one interpretation; not having a single clear meaning.",
+      "clue2": "vague, unclear, equivocal",
+      "clue3": "The contract's _____ wording led to a lengthy dispute between the two parties.",
+      "clue4": "Starts with a, has 9 letters"
+    },
+    {
+      "word": "inherent",
+      "clue1": "Existing as a natural or permanent quality of something; built-in.",
+      "clue2": "intrinsic, innate, fundamental",
+      "clue3": "There is an _____ risk in any investment, no matter how carefully it is planned.",
+      "clue4": "Starts with i, has 8 letters"
+    },
+    {
+      "word": "obsolete",
+      "clue1": "No longer produced or used; out of date and replaced by something newer.",
+      "clue2": "outdated, antiquated, defunct",
+      "clue3": "The old fax machine became _____ once email was widely adopted in the office.",
+      "clue4": "Starts with o, has 8 letters"
+    },
+    {
+      "word": "coherent",
+      "clue1": "Logical and consistent; forming a unified and understandable whole.",
+      "clue2": "logical, consistent, lucid",
+      "clue3": "Despite the complexity of the topic, her essay presented a _____ argument throughout.",
+      "clue4": "Starts with c, has 8 letters"
+    },
+    {
+      "word": "paradigm",
+      "clue1": "A typical example or model of something; a dominant framework of thinking.",
+      "clue2": "model, framework, archetype",
+      "clue3": "The discovery of DNA represented a _____ shift in the field of biology.",
+      "clue4": "Starts with p, has 8 letters"
+    },
+    {
+      "word": "arbitrary",
+      "clue1": "Based on random choice or personal whim rather than any reason or system.",
+      "clue2": "random, capricious, whimsical",
+      "clue3": "The teacher's grading seemed _____, with no clear rubric or consistent standards.",
+      "clue4": "Starts with a, has 9 letters"
+    },
+    {
+      "word": "nuanced",
+      "clue1": "Characterized by fine distinctions or slight differences in meaning or expression.",
+      "clue2": "refined, subtle, sophisticated",
+      "clue3": "The diplomat offered a _____ perspective that acknowledged the concerns of all sides.",
+      "clue4": "Starts with n, has 7 letters"
+    },
+    {
+      "word": "plausible",
+      "clue1": "Seeming reasonable or probable; appearing worthy of belief.",
+      "clue2": "credible, believable, feasible",
+      "clue3": "The detective considered several _____ explanations before narrowing down the suspects.",
+      "clue4": "Starts with p, has 9 letters"
+    },
+    {
+      "word": "concurrent",
+      "clue1": "Existing, happening, or done at the same time as something else.",
+      "clue2": "simultaneous, parallel, coexisting",
+      "clue3": "The two _____ events made it impossible for attendees to participate in both.",
+      "clue4": "Starts with c, has 10 letters"
+    },
+    {
+      "word": "anomaly",
+      "clue1": "Something that deviates from what is standard, normal, or expected.",
+      "clue2": "irregularity, deviation, aberration",
+      "clue3": "The sudden temperature spike was an _____ that puzzled the research team.",
+      "clue4": "Starts with a, has 7 letters"
+    },
+    {
+      "word": "catalyst",
+      "clue1": "A person or thing that precipitates a change or speeds up a process.",
+      "clue2": "trigger, stimulus, spark",
+      "clue3": "The economic crisis served as a _____ for sweeping reforms in the banking sector.",
+      "clue4": "Starts with c, has 8 letters"
+    },
+    {
+      "word": "scrutiny",
+      "clue1": "Critical observation or examination; close and thorough inspection.",
+      "clue2": "inspection, examination, analysis",
+      "clue3": "The company's financial records came under intense _____ after the audit revealed discrepancies.",
+      "clue4": "Starts with s, has 8 letters"
+    },
+    {
+      "word": "rhetoric",
+      "clue1": "The art of effective or persuasive speaking or writing, often seen as insincere.",
+      "clue2": "eloquence, oratory, persuasion",
+      "clue3": "The politician's speech was full of lofty _____ but offered no concrete policy solutions.",
+      "clue4": "Starts with r, has 8 letters"
+    },
+    {
+      "word": "synthesis",
+      "clue1": "The combination of ideas to form a theory or system; the merging of elements into a whole.",
+      "clue2": "combination, integration, fusion",
+      "clue3": "The paper presented a _____ of findings from over fifty different research studies.",
+      "clue4": "Starts with s, has 9 letters"
+    },
+    {
+      "word": "hierarchy",
+      "clue1": "A system in which members are ranked according to relative status or authority.",
+      "clue2": "ranking, pecking order, stratification",
+      "clue3": "The corporate _____ placed managers above team leads and below directors.",
+      "clue4": "Starts with h, has 9 letters"
+    },
+    {
+      "word": "mitigate",
+      "clue1": "To make something less severe, serious, or painful; to lessen the impact.",
+      "clue2": "alleviate, reduce, diminish",
+      "clue3": "The engineers built flood barriers to _____ the damage from future storms.",
+      "clue4": "Starts with m, has 8 letters"
+    },
+    {
+      "word": "precedent",
+      "clue1": "An earlier event or action regarded as an example or guide for future situations.",
+      "clue2": "example, standard, model",
+      "clue3": "The court ruling set a legal _____ that would influence decisions for decades.",
+      "clue4": "Starts with p, has 9 letters"
+    },
+    {
+      "word": "alleviate",
+      "clue1": "To make suffering, a deficiency, or a problem less severe or intense.",
+      "clue2": "ease, relieve, soothe",
+      "clue3": "The new medication helped _____ the patient's chronic pain significantly.",
+      "clue4": "Starts with a, has 9 letters"
+    }
+  ],
+  "gre": [
+    {
+      "word": "obsequious",
+      "clue1": "Excessively willing to serve or please others in a fawning manner.",
+      "clue2": "servile, fawning, sycophantic",
+      "clue3": "The _____ assistant agreed with every word the CEO said, never offering a different view.",
+      "clue4": "Starts with o, has 10 letters"
+    },
+    {
+      "word": "ephemeral",
+      "clue1": "Lasting for a very short time; transient and fleeting.",
+      "clue2": "fleeting, transient, momentary",
+      "clue3": "The beauty of the cherry blossoms was _____, lasting only a few days each spring.",
+      "clue4": "Starts with e, has 9 letters"
+    },
+    {
+      "word": "sycophant",
+      "clue1": "A person who acts in an excessively flattering way to gain advantage from someone important.",
+      "clue2": "flatterer, toady, bootlicker",
+      "clue3": "The king surrounded himself with every _____ at court, hearing only praise and never honest counsel.",
+      "clue4": "Starts with s, has 9 letters"
+    },
+    {
+      "word": "quixotic",
+      "clue1": "Exceedingly idealistic; unrealistic and impractical in pursuit of lofty goals.",
+      "clue2": "idealistic, impractical, fanciful",
+      "clue3": "His _____ quest to end all poverty single-handedly was admirable but ultimately doomed.",
+      "clue4": "Starts with q, has 8 letters"
+    },
+    {
+      "word": "laconic",
+      "clue1": "Using very few words to express meaning; terse in speech or writing.",
+      "clue2": "terse, concise, brief",
+      "clue3": "The general was known for his _____ responses, often answering complex questions with a single word.",
+      "clue4": "Starts with l, has 7 letters"
+    },
+    {
+      "word": "pernicious",
+      "clue1": "Having a harmful effect, especially in a gradual or hidden way.",
+      "clue2": "harmful, destructive, noxious",
+      "clue3": "The _____ influence of the propaganda slowly eroded public trust in democratic institutions.",
+      "clue4": "Starts with p, has 10 letters"
+    },
+    {
+      "word": "recalcitrant",
+      "clue1": "Having an obstinately uncooperative attitude toward authority or discipline.",
+      "clue2": "defiant, stubborn, unruly",
+      "clue3": "The _____ teenager refused to follow any of the school's rules despite repeated warnings.",
+      "clue4": "Starts with r, has 12 letters"
+    },
+    {
+      "word": "sagacious",
+      "clue1": "Having or showing keen mental discernment and good judgment; wise.",
+      "clue2": "wise, astute, perceptive",
+      "clue3": "The _____ elder offered advice that proved remarkably accurate years later.",
+      "clue4": "Starts with s, has 9 letters"
+    },
+    {
+      "word": "truculent",
+      "clue1": "Eager or quick to argue or fight; aggressively defiant.",
+      "clue2": "belligerent, combative, pugnacious",
+      "clue3": "The _____ negotiator made every discussion feel like a confrontation rather than a collaboration.",
+      "clue4": "Starts with t, has 9 letters"
+    },
+    {
+      "word": "perfunctory",
+      "clue1": "Carried out with a minimum of effort or reflection; done merely as a routine duty.",
+      "clue2": "cursory, mechanical, halfhearted",
+      "clue3": "He gave a _____ nod of approval without actually reading the proposal at all.",
+      "clue4": "Starts with p, has 11 letters"
+    },
+    {
+      "word": "loquacious",
+      "clue1": "Tending to talk a great deal; excessively chatty and verbose.",
+      "clue2": "talkative, garrulous, verbose",
+      "clue3": "The _____ dinner guest dominated the conversation for the entire evening without pause.",
+      "clue4": "Starts with l, has 10 letters"
+    },
+    {
+      "word": "capricious",
+      "clue1": "Given to sudden and unaccountable changes of mood or behavior; unpredictable.",
+      "clue2": "fickle, erratic, mercurial",
+      "clue3": "The _____ weather shifted from bright sunshine to heavy rain within minutes.",
+      "clue4": "Starts with c, has 10 letters"
+    },
+    {
+      "word": "sanguine",
+      "clue1": "Optimistic or positive, especially in a difficult situation.",
+      "clue2": "optimistic, hopeful, buoyant",
+      "clue3": "Despite the setbacks, the team leader remained _____ about their chances of success.",
+      "clue4": "Starts with s, has 8 letters"
+    },
+    {
+      "word": "insipid",
+      "clue1": "Lacking flavor, vigor, or interest; dull and uninspiring.",
+      "clue2": "bland, tasteless, vapid",
+      "clue3": "The critic dismissed the novel as _____, noting its flat characters and predictable plot.",
+      "clue4": "Starts with i, has 7 letters"
+    },
+    {
+      "word": "enervate",
+      "clue1": "To cause someone to feel drained of energy or vitality; to weaken.",
+      "clue2": "exhaust, debilitate, weaken",
+      "clue3": "The oppressive heat seemed to _____ everyone, leaving them too tired to move.",
+      "clue4": "Starts with e, has 8 letters"
+    },
+    {
+      "word": "fecund",
+      "clue1": "Producing an abundance of offspring or new growth; intellectually productive.",
+      "clue2": "fertile, prolific, fruitful",
+      "clue3": "The composer's _____ imagination produced over three hundred works in a single decade.",
+      "clue4": "Starts with f, has 6 letters"
+    },
+    {
+      "word": "pellucid",
+      "clue1": "Translucently clear in style or meaning; easily understood.",
+      "clue2": "transparent, lucid, crystalline",
+      "clue3": "The professor's _____ explanation made even the most complex theory accessible to beginners.",
+      "clue4": "Starts with p, has 8 letters"
+    },
+    {
+      "word": "tendentious",
+      "clue1": "Expressing or promoting a particular cause or viewpoint, especially a controversial one.",
+      "clue2": "biased, partisan, slanted",
+      "clue3": "The documentary was criticized as _____ because it presented only one side of the argument.",
+      "clue4": "Starts with t, has 11 letters"
+    },
+    {
+      "word": "verisimilitude",
+      "clue1": "The appearance of being true or real; the quality of seeming believable.",
+      "clue2": "plausibility, realism, authenticity",
+      "clue3": "The novel's _____ was so striking that readers often mistook its fiction for memoir.",
+      "clue4": "Starts with v, has 14 letters"
+    },
+    {
+      "word": "parsimonious",
+      "clue1": "Excessively unwilling to spend money or use resources; extremely frugal.",
+      "clue2": "stingy, miserly, tightfisted",
+      "clue3": "The _____ landlord refused to repair the broken heater despite numerous complaints.",
+      "clue4": "Starts with p, has 12 letters"
+    }
+  ]
+}
